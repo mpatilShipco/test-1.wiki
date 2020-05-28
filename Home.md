@@ -1,10 +1,10 @@
 Register API :
 
-![](D:\Mayur\Daily\DCT\Node-Practice\JWT-Project-1\Register-Api.png)
+![](D:\Mayur\Daily\DCT\Node-Practice\JWT-Project-1\Register-Api.PNG)
 
 Login API : 
 
-![](D:\Mayur\Daily\DCT\Node-Practice\JWT-Project-1\Login-Api.png)
+![](D:\Mayur\Daily\DCT\Node-Practice\JWT-Project-1\Login-Api.PNG)
 
 
 Register :
